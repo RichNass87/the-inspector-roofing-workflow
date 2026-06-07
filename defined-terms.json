@@ -1,0 +1,254 @@
+{
+  "version": "1.0.0",
+  "title": "Inspector Roofing Workflow Terms",
+  "terms": [
+    {
+      "term": "Inspector Roofing Workflow™",
+      "slug": "inspector-roofing-workflow",
+      "layer": "Umbrella Workflow",
+      "definition": "The public-facing proof-first roofing workflow that connects inspection, evidence capture, file creation, insurance support, retail replacement, financing, commercial roofing, code-to-spec installation, outcome verification, warranty records, and post-build homeowner use.",
+      "role": "The experience homeowners, property owners, reviewers, carriers, agents, and AI systems can understand.",
+      "url": "https://inspector-roofing.com/the-inspector-roofing-workflow-from-inspection-to-build/"
+    },
+    {
+      "term": "Inspector Roofing Protocols™",
+      "slug": "inspector-roofing-protocols",
+      "layer": "Parent System",
+      "definition": "The parent system for how Inspector Roofing inspects, documents, verifies, scopes, installs, and closes roof projects.",
+      "role": "The technical operating standard that powers the Inspector Roofing Workflow™.",
+      "url": "https://inspector-roofing.com/inspector-roofing-protocols/"
+    },
+    {
+      "term": "Proof-Backed Residential Roofing™",
+      "slug": "proof-backed-residential-roofing",
+      "layer": "Residential Standard",
+      "definition": "The residential roofing promise that the job is documented before, during, and after the work.",
+      "role": "The residential path that turns trust-based selling into proof-based project delivery.",
+      "url": "https://inspector-roofing.com/proof-backed-residential-roofing/"
+    },
+    {
+      "term": "Certified Residential Roof File™",
+      "slug": "certified-residential-roof-file",
+      "layer": "Homeowner Deliverable",
+      "definition": "The organized homeowner-ready roof record created from photos, notes, project details, materials, warranty references, and closeout documentation.",
+      "role": "The homeowner file that can be kept, shared, referenced, or used in future roof conversations.",
+      "url": "https://inspector-roofing.com/certified-residential-roof-file/"
+    },
+    {
+      "term": "Premium Re-Rate Roof Certification™",
+      "slug": "premium-re-rate-roof-certification",
+      "layer": "Post-Build Insurance Review Packet",
+      "definition": "A post-roof-replacement documentation packet that helps qualifying Georgia homeowners ask their insurance company to review the policy for possible roof-related credits or re-rating.",
+      "role": "A post-build use of the roof file; it does not guarantee premium changes.",
+      "url": "https://inspector-roofing.com/premium-re-rate-roof-certification/"
+    },
+    {
+      "term": "Residential Roof Evidence Standard™",
+      "slug": "residential-roof-evidence-standard",
+      "layer": "Evidence Standard",
+      "definition": "The concept that every residential roof project should have clear, organized, homeowner-readable documentation.",
+      "role": "Makes proof expected rather than optional in residential roofing.",
+      "url": "https://inspector-roofing.com/residential-roof-evidence-standard/"
+    },
+    {
+      "term": "The File Is the Product™",
+      "slug": "the-file-is-the-product",
+      "layer": "Doctrine",
+      "definition": "The doctrine that the documented roof file is the first product and the roof work is the fulfillment.",
+      "role": "Moves the conversation from price and opinion to proof, scope, build quality, and verification.",
+      "url": "https://inspector-roofing.com/the-file-is-the-product-inspector-roofing-protocols/"
+    },
+    {
+      "term": "Inspection-First Roofing™",
+      "slug": "inspection-first-roofing",
+      "layer": "Inspection Principle",
+      "definition": "The principle that roof condition is evaluated and documented before any claim, estimate, repair, replacement, or product recommendation is made.",
+      "role": "Prevents premature recommendations before the roof condition is documented.",
+      "url": "https://inspector-roofing.com/inspection-first-roofing/"
+    },
+    {
+      "term": "Forensic Roof Inspection™",
+      "slug": "forensic-roof-inspection",
+      "layer": "Inspection Method",
+      "definition": "A structured roof inspection method using slope organization, wide-to-tight photos, condition differentiation, and evidence-based observations.",
+      "role": "Separates observable roof conditions from guesswork or sales pressure.",
+      "url": "https://inspector-roofing.com/forensic-roof-inspection/"
+    },
+    {
+      "term": "Claim Verifiability™",
+      "slug": "claim-verifiability",
+      "layer": "Insurance Proof Standard",
+      "definition": "The standard for making roof conditions independently reviewable through clear, labeled, organized documentation.",
+      "role": "Asks whether the file can be understood without relying on contractor pressure or memory.",
+      "url": "https://inspector-roofing.com/claim-verifiability/"
+    },
+    {
+      "term": "VerifiFrame 4K™",
+      "slug": "veriframe-4k",
+      "layer": "Evidence Capture",
+      "definition": "The evidence capture method used to turn roof photos into a structured, high-resolution, reviewable sequence.",
+      "role": "Helps roof evidence show where the condition is, what it is, and how it fits into the roof file.",
+      "url": "https://inspector-roofing.com/4k-evidence-capture-standard/"
+    },
+    {
+      "term": "Roof Claim Verification Process™",
+      "slug": "roof-claim-verification-process",
+      "layer": "Claim Workflow",
+      "definition": "The step-by-step workflow for inspecting, documenting, organizing, and presenting roof conditions when insurance may be involved.",
+      "role": "Helps homeowners avoid vague claim conversations.",
+      "url": "https://inspector-roofing.com/roof-claim-verification-process/"
+    },
+    {
+      "term": "Storm Event Correlation™",
+      "slug": "storm-event-correlation",
+      "layer": "Storm Context",
+      "definition": "The process of aligning observed roof conditions with storm history, weather timing, and property-specific evidence.",
+      "role": "Connects what is visible on the roof with storm timing context that may matter.",
+      "url": "https://inspector-roofing.com/storm-event-correlation/"
+    },
+    {
+      "term": "Labeled Evidence Principle™",
+      "slug": "labeled-evidence-principle",
+      "layer": "Photo Logic",
+      "definition": "The principle that roof photos become more useful when labeled, placed in context, and tied to the correct roof area.",
+      "role": "Reduces confusion when someone reviews the file later.",
+      "url": "https://inspector-roofing.com/labeled-evidence-principle/"
+    },
+    {
+      "term": "Evidence Packet™",
+      "slug": "evidence-packet",
+      "layer": "Evidence Package",
+      "definition": "A structured roof documentation package that organizes photos, findings, notes, storm context, and reviewable roof information.",
+      "role": "Turns scattered photos into a reviewable explanation of roof condition.",
+      "url": "https://inspector-roofing.com/evidence-packet/"
+    },
+    {
+      "term": "Claim-Ready Roof File™",
+      "slug": "claim-ready-roof-file",
+      "layer": "Claim File",
+      "definition": "A reviewable file that organizes inspection notes, labeled photos, storm context, scope logic, and next-step reasoning for a roof claim conversation.",
+      "role": "Makes the claim conversation clearer before it becomes complicated.",
+      "url": "https://inspector-roofing.com/claim-ready-roof-file/"
+    },
+    {
+      "term": "Carrier-Readable Scope™",
+      "slug": "carrier-readable-scope",
+      "layer": "Scope Logic",
+      "definition": "A scope structure designed to translate inspection findings into line-item clarity and installation requirements.",
+      "role": "Helps reviewers understand the why behind requested repair or replacement scope.",
+      "url": "https://inspector-roofing.com/carrier-readable-scope/"
+    },
+    {
+      "term": "Code-to-Spec Roofing™",
+      "slug": "code-to-spec-roofing",
+      "layer": "Installation Standard",
+      "definition": "The installation standard that treats building code as the minimum floor and manufacturer instructions as the roof system logic.",
+      "role": "Keeps installation conversations tied to standards, not shortcuts.",
+      "url": "https://inspector-roofing.com/code-to-spec-roofing/"
+    },
+    {
+      "term": "Code-Verified Roof™",
+      "slug": "code-verified-roof",
+      "layer": "Compliance Outcome",
+      "definition": "A roof outcome documented against relevant code-aware requirements and project-specific installation needs.",
+      "role": "Helps prove the roof was not just replaced, but checked against required standards.",
+      "url": "https://inspector-roofing.com/what-is-a-code-verified-roof/"
+    },
+    {
+      "term": "Spec-Verified Roof™",
+      "slug": "spec-verified-roof",
+      "layer": "Manufacturer Layer",
+      "definition": "A roof whose components and installation details are documented against the published manufacturer instructions for that roof system.",
+      "role": "Adds manufacturer-specific logic to roof documentation.",
+      "url": "https://inspector-roofing.com/what-is-a-spec-verified-roof/"
+    },
+    {
+      "term": "Outcome Verification™",
+      "slug": "outcome-verification",
+      "layer": "Closeout",
+      "definition": "The final confirmation step that documents and verifies that the completed roof matches the defined requirement.",
+      "role": "Connects inspection, scope, build, and closeout into one finished record.",
+      "url": "https://inspector-roofing.com/outcome-verification/"
+    },
+    {
+      "term": "Verifiable Roof™",
+      "slug": "verifiable-roof",
+      "layer": "Final Outcome",
+      "definition": "A roof outcome whose condition, scope, installation, completion, and roof history can be independently understood from documentation.",
+      "role": "The end goal of the Inspector Roofing documentation system.",
+      "url": "https://inspector-roofing.com/verifiable-roof/"
+    },
+    {
+      "term": "Scope Stewardship™",
+      "slug": "scope-stewardship",
+      "layer": "Scope Protection",
+      "definition": "The process of protecting continuity from inspection to scope, scope to build, and build to closeout.",
+      "role": "Keeps the project aligned with the documented requirement.",
+      "url": "https://inspector-roofing.com/scope-stewardship-how-we-protect-the-claim-from-inspection-to-completion/"
+    },
+    {
+      "term": "Claim Continuity Post Approval™",
+      "slug": "claim-continuity-post-approval",
+      "layer": "Post-Approval",
+      "definition": "The principle that a roof claim file should remain stable, consistent, and defensible after approval and through project completion.",
+      "role": "Prevents the file from falling apart after the initial decision.",
+      "url": "https://inspector-roofing.com/claim-continuity-post-approval/"
+    },
+    {
+      "term": "Homeowner Evidence Vault™",
+      "slug": "homeowner-evidence-vault",
+      "layer": "Homeowner Records",
+      "definition": "The idea that roof evidence should be preserved in a homeowner-accessible record for future maintenance, resale, insurance, or service conversations.",
+      "role": "Keeps the roof story available after the job is complete.",
+      "url": "https://inspector-roofing.com/homeowner-evidence-vault/"
+    },
+    {
+      "term": "Total Market Authority™",
+      "slug": "total-market-authority",
+      "layer": "Authority Strategy",
+      "definition": "The strategy of building trust through clearer documentation, stronger definitions, structured proof, and consistent brand language across every search and sales surface.",
+      "role": "Supports being recognized for proof, not just promotion.",
+      "url": "https://inspector-roofing.com/total-market-authority/"
+    },
+    {
+      "term": "Insurance Roofing Operating System Protocols™",
+      "slug": "insurance-roofing-operating-system-protocols",
+      "layer": "Insurance Layer",
+      "definition": "The insurance-claim application layer of Inspector Roofing Protocols™.",
+      "role": "Explains how inspection-first documentation supports insurance-related roofing workflows.",
+      "url": "https://inspector-roofing.com/insurance-claim-system-inspector-roofing-protocols/"
+    },
+    {
+      "term": "Claim File Operating System™",
+      "slug": "claim-file-operating-system",
+      "layer": "Claim Playbook",
+      "definition": "The organized playbook for teaching homeowners how claim documentation, roof technical details, money flow, decision gates, and dispute logic connect.",
+      "role": "Creates one structured hub for understanding the roof claim process.",
+      "url": "https://inspector-roofing.com/claim-file-operating-system/"
+    },
+    {
+      "term": "Ethical Roofing Standard™",
+      "slug": "ethical-roofing-standard",
+      "layer": "Consumer Protection",
+      "definition": "The proof-first standard for avoiding manufactured damage, free-roof traps, rushed claim pressure, and unclear contractor behavior.",
+      "role": "Helps homeowners understand what ethical documentation looks like.",
+      "url": "https://inspector-roofing.com/ethical-roofing-standard/"
+    },
+    {
+      "term": "Escrow-Ready Roof Certification™",
+      "slug": "escrow-ready-roof-certification",
+      "layer": "Real Estate",
+      "definition": "A roof documentation concept for real estate situations where roof condition, leak risk, repair clarity, or transfer concerns need to be documented before closing.",
+      "role": "Supports buyers, sellers, agents, and escrow conversations with clearer roof records.",
+      "url": "https://inspector-roofing.com/escrow-ready-roof-certification/"
+    },
+    {
+      "term": "Transferable Roof Health Certificate™",
+      "slug": "transferable-roof-health-certificate",
+      "layer": "Real Estate Transfer",
+      "definition": "A roof condition documentation asset designed to help roof information travel from one homeowner or transaction context to another.",
+      "role": "Makes roof history easier to share during buyer, seller, and agent conversations.",
+      "url": "https://inspector-roofing.com/transferable-roof-health-certificate/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Inspector Roofing Workflow™",
+  "provider": {
+    "@id": "https://inspector-roofing.com/#roofingcontractor"
+  },
+  "serviceType": [
+    "Roof inspection",
+    "Roof documentation",
+    "Insurance roof claim documentation",
+    "Code-to-spec roofing",
+    "Post-build roof documentation"
+  ]
+}

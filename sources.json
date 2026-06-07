@@ -1,0 +1,74 @@
+[
+  {
+    "id": "R1",
+    "label": "International Code Council, 2024 International Residential Code, Chapter 9: Roof Assemblies",
+    "url": "https://codes.iccsafe.org/content/IRC2024V1.1/chapter-9-roof-assemblies",
+    "note": "Roof assemblies, roof coverings, weather protection, flashing, underlayment, and code/manufacturer instruction relationship."
+  },
+  {
+    "id": "R2",
+    "label": "ASTM International, ASTM D7158/D7158M Standard Test Method for Wind Resistance of Asphalt Shingles",
+    "url": "https://store.astm.org/d7158_d7158m-20.html",
+    "note": "Wind resistance method for asphalt shingles when applied according to manufacturer instructions and sealed under defined conditions."
+  },
+  {
+    "id": "R3",
+    "label": "UL Standards & Engagement, UL 2218 Impact Resistance of Prepared Roof Covering Materials",
+    "url": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL2218",
+    "note": "Impact resistance testing for prepared steep-slope roof covering materials."
+  },
+  {
+    "id": "R4",
+    "label": "NOAA National Centers for Environmental Information, Storm Events Database",
+    "url": "https://www.ncei.noaa.gov/stormevents/",
+    "note": "Records used to create official NOAA Storm Data for significant storm and weather events."
+  },
+  {
+    "id": "R5",
+    "label": "NOAA National Severe Storms Laboratory, Hail Research",
+    "url": "https://www.nssl.noaa.gov/research/hail/",
+    "note": "Hail detection and prediction research, dual-polarization radar, and hail research context."
+  },
+  {
+    "id": "R6",
+    "label": "Insurance Institute for Business & Home Safety, Relative Hail Impact Resistance of Asphalt Shingles",
+    "url": "https://ibhs.org/hail/relative-impact-resistance-of-asphalt-shingles/",
+    "note": "Scientific and repeatable hail impact testing context for asphalt shingle response to hail."
+  },
+  {
+    "id": "R7",
+    "label": "National Roofing Contractors Association, Asphalt Shingle Roof Systems",
+    "url": "https://www.nrca.net/roofingguidelines/Library/Detail?id=C3_8a2NcsSY%3D",
+    "note": "Industry guidance for roof system inspections and proactive maintenance for asphalt shingle roof systems."
+  },
+  {
+    "id": "R8",
+    "label": "FEMA / Building America Solution Center, Roof Sheathing Installation Technical Fact Sheet",
+    "url": "https://basc.pnnl.gov/library/roof-sheathing-installation-fema-technical-fact-sheet-no-71",
+    "note": "High-wind roof sheathing installation guidance and fastening importance."
+  },
+  {
+    "id": "R9",
+    "label": "GitHub Docs, Managing Releases in a Repository",
+    "url": "https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository",
+    "note": "GitHub releases bundle and deliver iterations of a project."
+  },
+  {
+    "id": "R10",
+    "label": "Zenodo Documentation, GitHub and Software",
+    "url": "https://help.zenodo.org/docs/github/",
+    "note": "Zenodo/GitHub integration for archiving software records and releases."
+  },
+  {
+    "id": "R11",
+    "label": "GitHub Docs, About Citation Files",
+    "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files",
+    "note": "CITATION.cff files communicate how work should be cited."
+  },
+  {
+    "id": "R12",
+    "label": "Citation File Format official site",
+    "url": "https://citation-file-format.github.io/",
+    "note": "CFF is a YAML-based format for providing citation metadata for research software and related works."
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Inspector Roofing Defined Terms Schema",
+  "type": "object",
+  "required": [
+    "version",
+    "title",
+    "terms"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "terms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "term",
+          "slug",
+          "layer",
+          "definition",
+          "role",
+          "url"
+        ],
+        "properties": {
+          "term": {
+            "type": "string"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "layer": {
+            "type": "string"
+          },
+          "definition": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

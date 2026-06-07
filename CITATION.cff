@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or reference this standard, please cite it using the metadata below."
+type: report
+title: "The Inspector Roofing Workflow™: A Proof-First Roofing Documentation Standard from Inspection to Build"
+authors:
+  - family-names: "Nasser"
+    given-names: "Richard"
+    affiliation: "Inspector Roofing and Restoration"
+repository-code: "https://github.com/RichNass87/inspector-roofing-workflow"
+url: "https://inspector-roofing.com/the-inspector-roofing-workflow-from-inspection-to-build/"
+abstract: "A proof-first roofing workflow powered by Inspector Roofing Protocols™ for inspection, evidence capture, roof file creation, insurance support, scope continuity, code-to-spec installation, outcome verification, warranty records, and post-build homeowner use."
+keywords:
+  - roofing
+  - roof inspection
+  - roof documentation
+  - evidence packet
+  - insurance claim documentation
+  - code-to-spec roofing
+  - homeowner roof file
+  - roof closeout
+  - storm damage documentation
+license: "CC-BY-4.0"
+version: "1.0.0"
+date-released: "2026-06-07"

@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the Inspector Roofing Workflow™?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is a documentation-first roofing process that connects inspection, evidence capture, residential, commercial, insurance, retail, financing, code-to-spec installation, warranty, closeout, and post-build use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does documentation guarantee insurance approval or lower premium?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Carrier decisions remain carrier decisions. Documentation supports a review request but does not guarantee a result."
+      }
+    }
+  ]
+}
