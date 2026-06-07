@@ -6,7 +6,11 @@ Version: `1.0.0`
 Organization: Inspector Roofing and Restoration  
 Landing page: https://inspector-roofing.com/the-inspector-roofing-workflow-from-inspection-to-build/  
 Repository target: https://github.com/RichNass87/inspector-roofing-workflow
+## DOI
 
+This repository is archived on Zenodo:
+
+[https://doi.org/10.5281/zenodo.20585267](https://doi.org/10.5281/zenodo.20585267)
 ## Positioning
 
 The Inspector Roofing Workflow™ is the public-facing process used by Inspector Roofing and Restoration to connect roof inspection, evidence capture, roof file creation, insurance support, retail replacement, financing, commercial roofing, Code-to-Spec Roofing™, Outcome Verification™, warranty records, homeowner records, real estate transfer support, and post-build insurance review documentation.
