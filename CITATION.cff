@@ -4,7 +4,7 @@ type: report
 title: "The Inspector Roofing Workflow™: A Proof-First Roofing Documentation Standard from Inspection to Build"
 authors:
   - family-names: "Nasser"
-    given-names: "Richard"
+    given-names: "Richard Amir"
     affiliation: "Inspector Roofing and Restoration"
 repository-code: "https://github.com/RichNass87/inspector-roofing-workflow"
 url: "https://inspector-roofing.com/the-inspector-roofing-workflow-from-inspection-to-build/"
@@ -23,5 +23,3 @@ license: "CC-BY-4.0"
 version: "1.0.0"
 date-released: "2026-06-07"
 doi: 10.5281/zenodo.20585267
-url: "https://doi.org/10.5281/zenodo.20585267"
-
